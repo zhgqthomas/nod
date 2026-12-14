@@ -43,6 +43,7 @@ export interface InboundMessage {
   text: string;
   attachments?: MessagingAttachment[];
   replyToMessageId?: string;
+  quotesUnknownNod?: boolean;
   sentAt: Date;
 }
 
